@@ -21,9 +21,11 @@
     <p>Déjanos tu mensaje. La página es estática: no guarda datos, solo confirma el envío.</p>
     <form id="contacto">
       <label>DNI<input type="text" name="nombre" required></label>
+       <label>TU HOBBY <textarea name="mensaje" rows="5" required></textarea>
       <label>Nombre completo <input type="text" name="nombre" required></label>
       <label>Correo electrónico <input type="email" name="correo" required></label>
-      <label>Mensaje <textarea name="mensaje" rows="5" required></textarea></label>
+      <label>Mensaje <textarea name="mensaje" rows="5" required>
+      </textarea></label>
       <button class="enviar" type="submit">Enviar mensaje</button>
     </form>
     <p id="mensaje" role="status"></p>
